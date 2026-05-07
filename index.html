@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Коньяк VS: Энергия молодости и строгость традиций</title>
+    <meta name="description" content="Коньяк VS (Very Special) — базовая категория благородного напитка. Требования к выдержке, сравнение с VSOP, правила подачи и дегустации.">
+    <style>
+    /* ===== БАЗОВЫЕ СТИЛИ ===== */
+    body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background-color: #f8fafc;
+        color: #1e293b;
+        line-height: 1.6;
+        padding: 40px 20px;
+        margin: 0;
+    }
+    .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background: #ffffff;
+        padding: 50px;
+        border-radius: 24px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.02);
+    }
+    .section-header h1 {
+        font-size: 2.5rem;
+        color: #0f172a;
+        margin-bottom: 40px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    /* Основной стиль карточки */
+    .criteria-card {
+        background-color: #ffffff;
+        border-radius: 20px;
+        padding: 30px;
+        margin-bottom: 25px;
+        border: 1px solid #e2e8f0;
+        display: flex;
+        gap: 25px;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+    .criteria-card:hover {
+        transform: scale(1.01);
+        box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+    }
+
+    .criteria-card::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+        width: 6px;
+    }
+
+    .card-blue::before { background: #3b82f6; }
+    .card-red::before { background: #ef4444; }
+    .card-green::before { background: #10b981; }
+    .card-orange::before { background: #f59e0b; }
+    .card-purple::before { background: #8b5cf6; }
+
+    .card-icon {
+        font-size: 2.5rem;
+        min-width: 60px;
+        height: 60px;
+        background: #f1f5f9;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 15px;
+    }
+
+    .card-content h2 {
+        margin: 0 0 12px 0;
+        font-size: 1.4rem;
+        color: #0f172a;
+    }
+
+    .card-content p {
+        margin: 0 0 15px 0;
+        color: #475569;
+        font-size: 1.05rem;
+    }
+
+    .card-content p:last-child { margin-bottom: 0; 
+    }
+        
+.hero-section {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+    border-radius: 24px;
+    padding: 60px 40px;
+    margin-bottom: 40px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    color: white;
+}
+.hero-badge {
+    display: inline-block;
+    background: #3b82f6;
+    padding: 6px 16px;
+    border-radius: 100px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+.hero-section h1 {
+    color: #ffffff !important;
+    font-size: 2.8rem;
+    margin: 0;
+    border: none !important;
+}
+.hero-subtitle {
+    color: #94a3b8;
+    font-size: 1.1rem;
+    margin-top: 15px;
+}
+        
+.top3-header-block {
+    background: linear-gradient(135deg, #2d3748 0%, #4a5568 100%);
+    padding: 25px 30px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.top3-header-block h2 {
+    margin: 0;
+    padding: 0;
+    font-size: 2.2rem;
+    color: #ffffff !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    letter-spacing: -0.01em;
+    border: none !important;
+}
+
+.top3-header-block h2::before {
+    content: "🥃";
+    font-size: 1.2em;
+}
+
+@media (max-width: 768px) {
+    .top3-header-block h2 { font-size: 1.8rem; }
+}
+
+.category-divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 60px 0 30px;
+    padding: 15px 25px;
+    background: #f1f5f9;
+    border-radius: 12px;
+    border-left: 5px solid #3b82f6;
+}
+.category-divider h2 {
+    margin: 0;
+    font-size: 1.6rem;
+    color: #1e293b;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: none !important;
+}
+
+.course-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    padding: 30px;
+    margin-bottom: 25px;
+    transition: all 0.3s ease;
+}
+.course-card:hover {
+    border-color: #3b82f6;
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.08);
+}
+.course-card h2 {
+    color: #1e293b;
+    font-size: 1.4rem;
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.course-card a {
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 600;
+}
+        
+.intro-expert-block {
+    background-color: #f8fafc;
+    border-left: 4px solid #3b82f6;
+    padding: 35px;
+    margin: 40px 0;
+    border-radius: 0 20px 20px 0;
+    position: relative;
+}
+
+.intro-expert-block::before {
+    content: "🍇";
+    position: absolute;
+    top: -15px;
+    left: -15px;
+    background: white;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.intro-expert-block p {
+    font-size: 1.15rem;
+    color: #334155;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.intro-expert-block p:last-child {
+    margin-bottom: 0;
+    font-style: normal;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 16px 12px;
+    }
+    .container {
+        padding: 20px 16px;
+        border-radius: 20px;
+    }
+    .hero-section {
+        padding: 32px 20px;
+        margin-bottom: 28px;
+    }
+    .hero-section h1 {
+        font-size: 1.9rem;
+        line-height: 1.3;
+    }
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    .intro-expert-block {
+        padding: 24px 18px;
+        margin: 28px 0;
+    }
+    .intro-expert-block p {
+        font-size: 1rem;
+    }
+    .course-card {
+        padding: 20px 18px;
+        margin-bottom: 20px;
+    }
+    .course-card h2 {
+        font-size: 1.3rem;
+    }
+    .criteria-card {
+        flex-direction: column;
+        gap: 12px;
+        padding: 22px 18px;
+    }
+    .card-icon {
+        min-width: 48px;
+        width: 48px;
+        height: 48px;
+        font-size: 1.8rem;
+    }
+    .card-content h2 {
+        font-size: 1.25rem;
+    }
+    .card-content p {
+        font-size: 0.95rem;
+    }
+    .category-divider {
+        margin: 40px 0 20px;
+        padding: 12px 18px;
+        gap: 10px;
+    }
+    .category-divider h2 {
+        font-size: 1.3rem;
+    }
+    .top3-header-block {
+        padding: 18px 16px;
+        margin-bottom: 24px;
+    }
+    .top3-header-block h2 {
+        font-size: 1.5rem;
+        gap: 8px;
+    }
+    .site-footer {
+        padding: 32px 20px 24px;
+        margin-top: 40px;
+        font-size: 0.85rem;
+    }
+    .footer-content {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    .footer-copyright {
+        text-align: center;
+    }
+}
+
+.site-footer {
+    background: #f1f5f9;
+    border-radius: 20px;
+    margin-top: 60px;
+    padding: 40px 40px 30px;
+    border-top: 1px solid #e2e8f0;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.footer-logo {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #0f172a;
+    letter-spacing: -0.2px;
+}
+.footer-links {
+    display: flex;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+.footer-links a {
+    color: #3b82f6;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: opacity 0.2s;
+}
+.footer-links a:hover {
+    text-decoration: underline;
+    opacity: 0.8;
+}
+.footer-copyright {
+    font-size: 0.8rem;
+    color: #5b6e8c;
+    text-align: left;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 20px;
+    margin-top: 8px;
+}
+</style>
+        
+</head>
+<body>
+    <div class="container">
+    <div class="hero-section">
+        <h1>Коньяк VS: <br>Энергия молодости и строгость традиций</h1>
+        <p class="hero-subtitle">Понимание базы — ключ к вершинам мастерства</p>
+    </div>
+
+<div style="text-align: center;"><img src="IMAGE 2026-04-01 01:05:29.jpg" alt="Коньяк VS" style="max-width: 80%; border-radius: 10px;"></div>
+
+<div class="intro-expert-block">
+<p>В мире благородного алкоголя коньяк заслуженно занимает место аристократа, чья родословная прослеживается на протяжении трех столетий. Каждая капля этого напитка — результат ревностно охраняемых методов производства, где время выступает главным союзником мастера. Базовая категория, открывающая знакомство с этим сложным миром, обозначается латинскими литерами VS (Very Special). Эта маркировка была введена британцами, главными ценителями и торговцами шарантскими дистиллятами в XVIII веке, и с тех пор она служит эталоном качества для молодых коньяков.</p>
+
+<p>Маркировка «Very Special» — это не просто обозначение возраста, это свидетельство особого характера. В отличие от своих старших собратьев, такой напиток сохраняет первозданную свежесть виноградной лозы и цветов, которые еще не успели полностью раствориться в густых древесных тонах. Это честный и открытый стиль, демонстрирующий мастерство дистилляции и качество исходного виноматериала.</p>
+</div>
+        
+<h2 style="font-size: 1.9rem; margin: 30px 0 20px;">Требования к категории VS</h2>
+
+<div class="top3-header-block">
+    <h2>Стандарты BNIC</h2>
+</div>
+        
+<div class="course-card">
+<h2>Чтобы иметь право носить гордое имя «Cognac»</h2>
+<p>Спиртной напиток должен быть произведен в строго ограниченном регионе Франции, где Атлантический океан и известковые почвы создают уникальный климат. Однако географии недостаточно — национальный регламент, который контролирует Межпрофессиональное бюро коньяка (BNIC), устанавливает жесткие рамки для каждой категории.</p>
+<p>Маркировка коньяка VS наносится на этикетку только в том случае, если соблюдены следующие условия:</p>
+</div>
+
+<div class="course-card">
+<h2>Минимальный возраст спиртов</h2>
+<p>Самый молодой дистиллят в купаже должен провести в дубовой бочке не менее двух лет. Важно понимать, что отсчет возраста начинается с 1 апреля года, следующего за сбором урожая.</p>
+</div>
+
+<div class="course-card">
+<h2>Двойная дистилляция</h2>
+<p>Спирт должен быть получен методом двукратного подогрева в медном шарантском аламбике. Первый этап дает «муть» (brouillis), а второй — «сердце» крепостью около 70%, которое и отправляется на выдержку.</p>
+</div>
+
+<div class="course-card">
+<h2>Сорта винограда</h2>
+<p>Основу должен составлять Уни Блан (более 95%), дополненный сортами Коломбар или Фоль Бланш.</p>
+</div>
+
+<div class="course-card">
+<h2>Крепость и натуральность</h2>
+<p>Финальный продукт в бутылке должен иметь крепость не менее 40%. Категорически запрещено добавление сахара для имитации зрелости, допускается лишь минимальное использование карамели для стандартизации цвета.</p>
+</div>
+
+<div class="category-divider"><span>📊</span> <h2>Сравнение VS и VSOP</h2></div>
+
+<div class="course-card">
+<h2>Для многих потребителей выбор между VS и VSOP становится дилеммой</h2>
+<p>Разница между ними кроется в философии выдержки. Если первая категория — это гимн весне и винограднику, то VSOP (Very Superior Old Pale) — это уже вдумчивый диалог с дубом. Разрыв в возрасте между ними кажется небольшим, но в бочке каждый лишний год меняет химический состав напитка.</p>
+</div>
+
+<div class="course-card">
+<h2>Длительность выдержки</h2>
+<p>Если для начальной категории достаточно двух лет, то VSOP обязан выдерживать контакт с деревом минимум четыре года. Это значительно смягчает агрессивные спиртовые пары.</p>
+</div>
+
+<div class="course-card">
+<h2>Ароматический профиль</h2>
+<p>В VS доминируют цветочные ноты (фиалка, роза) и оттенки свежего фрукта. VSOP уходит в сторону ванили, пряностей и сухофруктов. Далее следуют категории XO и Extra, где возраст измеряется десятилетиями, а букет наполняется кожей и сигарным ящиком.</p>
+</div>
+
+<div class="course-card">
+<h2>Взаимодействие с бочкой и цвет</h2>
+<p>Молодые спирты часто начинают свой путь в новых бочках, чтобы быстро набрать танины. Для более выдержанных категорий, таких как XO, мастера используют старые емкости, чтобы дерево не доминировало над вкусом. Чем выше статус (VS < VSOP < XO), тем глубже и темнее становится янтарный оттенок. Это происходит из-за постепенного окисления и экстракции веществ из древесины.</p>
+</div>
+
+<div class="course-card">
+<h2>Назначение</h2>
+<p>Категория «Very Special» — идеальный аперитив, в то время как более старый напиток требует спокойной обстановки и роли дижестива.</p>
+</div>
+
+<div class="course-card">
+<h2>Важно отметить</h2>
+<p>Маркировка — это лишь нижняя граница. Многие выдающиеся производители, включая <a href="https://novokubanskoe.ru/" target="_blank">Новокубанский</a> коньячный дом Новокубанское, зачастую используют в купажах гораздо более старые спирты, чем того требует закон, чтобы добиться эталонной мягкости и богатства вкуса. Здесь аутентичные образцы, созданные с соблюдением вековых стандартов, но на уникальной кубанской земле, традиции Шаранты встречаются с богатым терруаром левого берега Кубани.</p>
+</div>
+
+<div class="category-divider"><span>🍸</span> <h2>Как пить коньяк VS</h2></div>
+
+<div class="course-card">
+<h2>Аристократичное происхождение не означает излишней чопорности</h2>
+<p>Напротив, именно категория VS обладает наибольшей универсальностью в употреблении. Благодаря своей яркости, этот коньяк не теряется в сочетаниях, оставаясь узнаваемым и характерным.</p>
+<p>Существует несколько проверенных временем способов раскрыть потенциал молодого коньяка:</p>
+</div>
+
+<div class="course-card">
+<h2>Классическая дегустация</h2>
+<p>Подавайте напиток при температуре 18–20°C в бокале типа «тюльпан» (140–160 мл). Такая форма позволяет аромату концентрироваться, не обжигая рецепторы парами спирта.</p>
+</div>
+
+<div class="course-card">
+<h2>В составе коктейлей</h2>
+<p>В XIX веке именно этот напиток был сердцем миксологии. Для возрождения традиций можно приготовить «Сайд Кар» или «Александра», где фруктовая база VS раскроется с новой стороны.</p>
+</div>
+
+<div class="course-card">
+<h2>С гастрономическим сопровождением</h2>
+<p>В отличие от медитативных XO, молодые коньяки прекрасно сочетаются с морепродуктами (особенно устрицами), твердыми сырами и даже десертами на основе темного шоколада.</p>
+</div>
+
+<div class="course-card">
+<h2>«Long Drink»</h2>
+<p>Простое сочетание коньяка с качественным тоником или имбирным элем и льдом — отличный способ утолить жажду в жаркий полдень, сохраняя благородный подтекст вечера.</p>
+</div>
+
+<div class="course-card">
+<h2>Изучая возможности</h2>
+<p>Которые открывает перед вами маркировка начального уровня, вы постепенно учитесь ценить нюансы терруара. Например, продукция из Левобережья Кубани, где почва пропитана древним ракушечником Сарматского моря, обладает особой минеральностью, которую редко встретишь в массовых брендах.</p>
+<p>Познакомиться с полной палитрой вкусов — от дерзких трехлетних до легендарных коллекционных спиртов — можно, на сайте Новокубанского коньячного дома <a href="https://novokubanskoe.ru/" target="_blank">novokubanskoe.ru</a>. Там же вы найдете подробные описания каждой позиции, советы по сервировке и возможность прикоснуться к истории, которая создается прямо сейчас. Помните, что каждый литр 25-летнего коньяка — это результат испарения пятнадцати литров лучшего вина, и этот путь начинается именно с честной и яркой категории «Very Special».</p>
+</div>
+
+<div class="container" style="padding: 0; margin-top: 20px;">
+    <div class="section-header">
+        <h2 style="font-size: 2rem;">📌 Ключевые правила выбора коньяка VS</h2>
+    </div>
+<div class="criteria-card card-blue">
+        <div class="card-icon">🏷️</div>
+        <div class="card-content">
+<h2>Проверяем маркировку</h2>
+<p>Настоящий коньяк VS всегда имеет этикетку с указанием категории и региона производства Cognac. Остерегайтесь подделок: дешевые напитки часто маскируются под «коньячный напиток» или «бренди». Французское происхождение — гарантия соблюдения технологии.</p>
+<p>Изучайте мелкий шрифт: должно быть указано, что это продукт контролируемого наименования по происхождению (AOC Cognac).</p>
+</div>
+</div>
+        
+<div class="criteria-card card-red">
+        <div class="card-icon">👃</div>
+        <div class="card-content">
+<h2>Оцениваем аромат молодого коньяка</h2>
+<p>Качественный VS пахнет виноградом, грушей, абрикосом, цветами — никаких резких спиртовых «ударов» в нос. Это свежий, жизнерадостный аромат без доминирования ванили и дуба (они появляются позже).</p>
+<p>Если спирт слишком агрессивный или, наоборот, неестественно приторный — это признак нарушений технологии или добавления ароматизаторов.</p>
+</div>
+    </div>
+
+<div class="criteria-card card-green">
+        <div class="card-icon">🍷</div>
+        <div class="card-content"><h2>Правильная температура подачи</h2>
+<p>VS не нужно греть в ладонях — ему это противопоказано. Оптимальная температура 18–20°C. Перед подачей можно даже слегка охладить бутылку (до 16°C), чтобы освежить фруктовые ноты.</p>
+<p>Используйте бокалы-тюльпаны, но не снифтеры (широкие пузатые бокалы) — в них спирт будет слишком сильно бить в нос, убивая аромат.</p>
+</div>
+</div>
+        
+<div class="criteria-card card-orange">
+        <div class="card-icon">🍽️</div>
+        <div class="card-content">
+<h2>Идеальные гастрономические пары</h2>
+<p>Молодой коньяк хорош с устрицами, креветками, копченой рыбой, паштетами, фруктами (виноград, груши, яблоки), белым шоколадом, десертами с ягодами. Избегайте тяжелых мясных блюд и острых сыров — они заглушат тонкий букет.</p>
+<p>Классика: коньяк VS и дыня, коньяк VS и устрицы, коньяк VS и тартар из лосося.</p>
+</div>
+</div>
+        
+<div class="criteria-card card-purple">
+        <div class="card-icon">📖</div>
+        <div class="card-content">
+<h2>Коктейльная культура</h2>
+<p>Именно VS — выбор барменов для коктейлей. Sidecar, Alexander, French Connection, Champagne Cocktail — вот где раскрывается его яркость. Не бойтесь использовать коньяк в миксологии: многие классические рецепты были созданы именно под молодые выдержки.</p>
+<p>Попробуйте Versus: 50 мл VS, 20 мл ликера маракуйя, 10 мл сахарного сиропа, сок лайма — и вы поймете, почему эту категорию обожают профессионалы.</p>
+<p>И помните: каждый литр 25-летнего коньяка — это результат испарения пятнадцати литров лучшего вина, и этот путь начинается именно с честной и яркой категории «Very Special».</p>
+</div>
+    </div>
+</div>
+  
+<footer class="site-footer">
+    <div class="footer-content">
+        <div class="footer-logo">Коньячный гид | Категория VS</div>
+        <div class="footer-links">
+            <a href="#">Стандарты VS</a>
+            <a href="#">VS vs VSOP</a>
+            <a href="#">Как пить коньяк</a>
+            <a href="#">Новокубанское</a>
+        </div>
+    </div>
+    <div class="footer-copyright">
+        © 2026 Коньяк VS: энергия молодости и строгость традиций. Все права защищены.
+    </div>
+</footer>
+
+</div> <!-- закрываем .container -->
+</body>
+</html>
